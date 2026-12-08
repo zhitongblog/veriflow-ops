@@ -1,0 +1,7 @@
+name = "zyrelyx-veriflow-ops"
+main = "src/worker.ts"
+compatibility_date = "2026-11-01"
+
+routes = [
+  { pattern = "veriflow.doaipm.com", custom_domain = true }
+]
